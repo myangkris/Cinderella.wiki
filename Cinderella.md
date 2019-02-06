@@ -10,3 +10,4 @@ Once a user starts the washing machine, a timer will be started (usually 40 min)
 
 # Database Level Designs
 
+There are 4 entities in the DB design. They are: user, manager, washmachine, and site. Please see the Cinderella\docs\Database\CinderellaEERv1 and v4 for the details.
