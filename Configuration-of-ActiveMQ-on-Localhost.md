@@ -1,5 +1,5 @@
 1. Download from http://activemq.apache.org/activemq-5158-release.html
-2. tar -zxvf ~/Downloads/apache-activemq-5.15.8-bin.tar (MAC)
+2. `tar -zxvf ~/Downloads/apache-activemq-5.15.8-bin.tar`  (MAC)
 3. Download the activemq.xml file from https://github.com/myangkris/Cinderella/tree/activemq_demo/tools
 4. Replace the ~/Downloads/apache-activemq-5.15.8/conf/activemq.xml file with the one you just downloaded.
 5. Start MAMP and make sure your MySQL is started at 3306
