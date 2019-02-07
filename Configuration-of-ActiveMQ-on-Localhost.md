@@ -1,3 +1,4 @@
+0. Pull the code from `activemq_demo` branch.
 1. Download from http://activemq.apache.org/activemq-5158-release.html
 2. `tar -zxvf ~/Downloads/apache-activemq-5.15.8-bin.tar`  (MAC)
 3. Download or copy the `activemq.xml` file from https://github.com/myangkris/Cinderella/tree/activemq_demo/tools
