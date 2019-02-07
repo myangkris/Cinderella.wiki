@@ -4,8 +4,8 @@
 4. Replace the ~/Downloads/apache-activemq-5.15.8/conf/activemq.xml file with the one you just downloaded.
 5. Start MAMP and make sure your MySQL is started at 3306
 6. Create a database named "cinderella_mq"
-7. `cd ~/Downloads/apache-activemq-5.15.8/bin` and `./activemq start` to startActiveMQ
+7. ```cd ~/Downloads/apache-activemq-5.15.8/bin``` and ```./activemq start``` to startActiveMQ
 8. Open browser: http://localhost:8161/admin/queues.jsp and you can use "admin" as the username and password to login the monitor web page.
 9. Start Tomcat
-10. In the root directory of the project, run `curl -d "userId=user1&machineId=12345678&washingDuration=10000" http://127.0.0.1:8080/Cinderella/washing` and you will see 3 messages are sent to the message queue and consumed in 10 seconds.
+10. In the root directory of the project, run ```curl -d "userId=user1&machineId=12345678&washingDuration=10000" http://127.0.0.1:8080/Cinderella/washing``` and you will see 3 messages are sent to the message queue and consumed in 10 seconds.
 11. Go back to the browser and check the number of produce/consumed messages
