@@ -8,5 +8,5 @@
 7. ```cd ~/Downloads/apache-activemq-5.15.8/bin``` and ```./activemq start``` to start ActiveMQ
 8. Open browser: http://localhost:8161/admin/queues.jsp and you can use "admin" as the username and password to login the monitor web page.
 9. Start Tomcat
-10. In the root directory of the project, run ```curl -d "userId=user1&machineId=12345678&washingDuration=10000" http://127.0.0.1:8080/Cinderella/washing``` and you will see 3 messages are sent to the message queue and consumed in 10 seconds.
+10. In the root directory of the project, run ```curl -d "userId=user1&machineId=12345678&washingDuration=10000" http://127.0.0.1:8080/Cinderella/washing``` OR open browser: http://localhost:8080/Cinderella/washing?userId=user1&machineId=12345678&washingDuration=10000 and you will see 3 messages are sent to the message queue and consumed in 10 seconds.
 11. Go back to the browser and check the number of produce/consumed messages
