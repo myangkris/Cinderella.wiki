@@ -1,4 +1,4 @@
-1. get the most recent code from branch DatabaseEER
+1. Get the most recent code from branch DatabaseEER
 
 2. Open your local MySQL, for example MAMP
 
