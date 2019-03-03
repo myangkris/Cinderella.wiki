@@ -3,3 +3,8 @@
 ### 后端：李书征 王中维 孟良 Ganquan Wen 姜宇茜
 ### UX：李杰
 ### Demo：李书征
+
+
+### 前端： React js JSON
+### 手机端：Android
+### 后端：ActiveMQ 极光推送Service&API Spring(IOC) Maven Tomcat MySQL 
